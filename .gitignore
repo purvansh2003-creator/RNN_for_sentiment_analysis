@@ -1,0 +1,28 @@
+﻿# Dataset files
+IMDB Dataset.csv
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments
+venv/
+.venv/
+env/
+.env
+
+# Model artifacts
+*.h5
+*.keras
+*.pkl
+*.pt
+*.pth
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
